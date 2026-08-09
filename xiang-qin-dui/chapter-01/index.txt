@@ -1,0 +1,51 @@
+2:I[8061,["972","static/chunks/972-d0584390b5bdf9c5.js","634","static/chunks/634-cdaf7bf2d1d8bf12.js","38","static/chunks/app/novel/%5Bslug%5D/%5Bchapter%5D/page-637e74ab102070d1.js"],"default"]
+4:I[4707,[],""]
+7:I[6423,[],""]
+8:I[2707,["185","static/chunks/app/layout-713231853b01e3a3.js"],"default"]
+9:I[9670,["185","static/chunks/app/layout-713231853b01e3a3.js"],"ThemeProvider"]
+a:I[2972,["972","static/chunks/972-d0584390b5bdf9c5.js","160","static/chunks/app/not-found-d0cf564cdd441e32.js"],""]
+3:Tfa0,# 第1章 · Chapter 1
+
+01.相亲
+
+张泽禹抱着自己的华为matebook 14，在咖啡店里边等着自己今日的相亲对象，边忙着处理datapack。
+
+做一级市场的，按理说没有那么多谈恋爱的时间。这个圈子不算大，PDF隔一段时间总是新鲜的，他又稍微有点洁癖，不想哪天牵着现男友参加朋友聚会发现是在坐某一个人的前任。
+
+出国读MBA之前张泽宇就出柜了，已经做好了被断供的准备，但妈妈思想倒是比他想象的开放，还帮忙做了他老汉的思想工作。“总归是关起门过日子噻。”这么说着，倒是没人再评价他的性取向。
+
+张泽禹也有法子。过年回老家的时候，亲戚朋友知道他是同性恋，上门拜年也会假装可惜地说：“小宝这孩子打小省心，就是可惜喜欢男娃。”他每每听到这话，就放下手头上的事儿，坐在沙发边上，边拿起桌子上的果盘剥着，边听一帮三姑姥姥二舅爷说话，脸上直挂着笑，好像自己不是话题的中心。笑得别人发毛，心里犯嘀咕，茶也不敢喝，放下带的礼物匆忙拜了个早年就出门跑了，临走时脚上的雪地靴还打滑。
+
+像他下属说的，老大就跟个笑面虎一样。
+
+张泽禹回国没几年，职位上倒是连级跳，和他性子也脱不了干系。会来事儿，心思不放在脸上，逢人三分笑，到了该工作的时候也不含糊，能力也不错。还有点人脉关系—
+
+这点其实是最重要的。
+
+铺垫了这么多，其实对于出柜他也没有表面上那么不在乎。国外读书的时候没怎么交男朋友，但是出国前公开出柜那个假期倒是被老爸拿皮带抽了个半死，张泽禹总觉得自己有点亏了。但每次过年回家难免听到些闲言碎语，他知道老人心里总是难受的。
+
+可感情的事，如果真能妥协和改变就好了。纵使他有再大的神通，也不过是个普通人。
+
+总归已经做了选择，那就一条道走到黑，路都是人走出来的一话又说回来，这点为数不多的良心还没被工作泯灭，为着这个，他今年也相了两回亲了。
+
+张泽禹时常觉得他老妈才是更有能量的那个，比如说远在几千公里之外的东北，却能给他连找三回相亲对象，还或多或少跟他的职业有点沾边—今天这个，据说是个只比他大一岁的SVP。至于哪找来的人，他妈两个月前去三亚度假认识的，那个时候他还在吉隆坡出差，在双子塔附近的一家餐厅和海外消费项目的合伙人吃完饭，回酒店一看家庭群里的消息狂轰乱炸。
+
+“你是不知道人家小苏，长得又好看，家教又好，人还很热心。在海边的时候我帮你看了，身材也不错。还有好几个小年轻要微信的。要不是他拒绝的时候说自己喜欢男生，我看恐怕还轮不到你。小宝啊，你也老大不小了的，总归要关心关心自己的感情状况嘛，我跟你说…”
+
+几十个60s的语音听下来，张泽禹只觉得头昏脑胀。他老妈的功力，比很多PM还强，一张口说得天花乱坠，也不知道几分真几分假。就当完成任务了，再不济也能多个人脉。只是这相亲对象还不来，张泽禹抬抬腕看了眼表，离约定的时间只差2分钟了。
+
+咖啡店里的风铃响起，余光瞥见一个人匆匆忙忙朝他这个方向赶来。张泽禹抬头看见来人，下意识地一哆嗦，左手端起的咖啡滴洒了几滴在手上。
+
+一身挺阔的burberry的风衣，来人大步流星，带了些从外头赶来的寒气。
+
+“不好意思，我迟….Zack？”
+
+“苏总。”
+
+张泽禹打招呼的同时从纸盒里抽出两张纸巾，匆匆擦拭着手腕上留下的咖啡渍，语气状似波澜不惊。然而，天知道他的内心正以每秒五十条弹幕的速度在飞速滚动着。
+
+苍了个天的，怎么没人告诉他这个“小苏”，是苏新皓啊。5:["slug","xiang-qin-dui","d"]
+6:["chapter","chapter-01","d"]
+0:["yWyw2hz9N66oXsSOVMQwk",[[["",{"children":["novel",{"children":[["slug","xiang-qin-dui","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__?{\"slug\":\"xiang-qin-dui\",\"chapter\":\"chapter-01\"}",{}]}]}]}]},"$undefined","$undefined",true],["",{"children":["novel",{"children":[["slug","xiang-qin-dui","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"title":"相亲对象竟是","content":"$3","chapters":[{"slug":"chapter-01","title":"第1章 · Chapter 1","order":1},{"slug":"chapter-02","title":"第2章 · Chapter 2","order":2},{"slug":"chapter-03","title":"第3章 · Chapter 3","order":3},{"slug":"chapter-04","title":"第4章 · Chapter 4","order":4},{"slug":"chapter-05","title":"第5章 · Chapter 5","order":5},{"slug":"chapter-06","title":"第6章 · Chapter 6","order":6},{"slug":"chapter-07","title":"第7章 · Chapter 7","order":7},{"slug":"chapter-08","title":"第8章 · Chapter 8","order":8},{"slug":"chapter-09","title":"第9章 · Chapter 9","order":9},{"slug":"chapter-10","title":"第10章 · 番外：好事多磨","order":10}],"currentChapterSlug":"chapter-01","workSlug":"xiang-qin-dui","musicSrc":"$undefined","themeKey":"modern"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children","$6","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/441644f4b9715500.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{}],["$","body",null,{"className":"paper-texture min-h-screen","children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-screen flex flex-col items-center justify-center px-6 text-center","style":{"background":"var(--theme-background, #F5F0E8)"},"children":[["$","h1",null,{"className":"font-display text-6xl font-bold text-[var(--theme-text)] mb-4 opacity-20","children":"404"}],["$","p",null,{"className":"font-body text-lg text-[var(--theme-text-secondary)] mb-8","children":"这一页还没有故事"}],["$","$La",null,{"href":"/","className":"px-8 py-2.5 rounded-full font-heading text-sm tracking-wider bg-[var(--theme-text)] text-[var(--theme-paper)] hover:opacity-85 transition-opacity","children":"返回首页"}]]}],"notFoundStyles":[]}]}]]}]]}]],null],null],["$Lb",null]]]]
+b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"老头日记 — 一座数字文学馆"}],["$","meta","3",{"name":"description","content":"一座安静的数字文学馆。ALL FOR 宝铲。收录同人文学作品，沉浸式阅读，收藏级体验。张泽禹 x 苏新皓。"}],["$","meta","4",{"name":"author","content":"ImnotZoe"}],["$","meta","5",{"name":"keywords","content":"老头日记,宝铲,同人文学,数字文学馆,张泽禹,苏新皓,在线阅读"}],["$","meta","6",{"property":"og:title","content":"老头日记 — 一座数字文学馆"}],["$","meta","7",{"property":"og:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。张泽禹 x 苏新皓。"}],["$","meta","8",{"property":"og:site_name","content":"老头日记"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"老头日记"}],["$","meta","13",{"name":"twitter:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。"}]]
+1:null

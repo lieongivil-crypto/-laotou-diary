@@ -1,0 +1,35 @@
+2:I[8061,["972","static/chunks/972-d0584390b5bdf9c5.js","634","static/chunks/634-cdaf7bf2d1d8bf12.js","38","static/chunks/app/novel/%5Bslug%5D/%5Bchapter%5D/page-637e74ab102070d1.js"],"default"]
+4:I[4707,[],""]
+7:I[6423,[],""]
+8:I[2707,["185","static/chunks/app/layout-713231853b01e3a3.js"],"default"]
+9:I[9670,["185","static/chunks/app/layout-713231853b01e3a3.js"],"ThemeProvider"]
+a:I[2972,["972","static/chunks/972-d0584390b5bdf9c5.js","160","static/chunks/app/not-found-d0cf564cdd441e32.js"],""]
+3:Te36,# 第1章 · Chapter 1
+
+01、
+
+宝铲两人拜入青云峰宗主老头门下的时间不早不晚，前后脚。也因此，一月份出生的铲爷成为了四月出生的小宝的师兄。几个月的时间对于修仙而言，不过弹指一挥间。
+
+小宝小时候对于这个没大他多久的师兄很是崇拜一一即便老头桃李满天下，他同样有其他师兄。原因无他，崇拜力量是人的本能。比起还在俗世里作为独子长大所铸就的真善美，修仙世界更简单也更残忍，没有小孩，只有弱者。宗门同样是个小型社会，出身好实力也不错的铲爷很快就站稳了脚跟，毕竟这儿信奉的是天杀的强者为尊。
+
+小宝没有那么好的待遇。他不像产业，还在家中时早早就练了修仙功法，小宝俗家出身，只跟着村子里的春师傅练习过拳法。他读书也不错，但这显然对修仙毫无益处。眼看产业都练气二层了，他还卡在引气入体。产业对他的态度不算热络，小宝也是个犟性子，隐隐感受到产业的冷漠，也不愿意拉下脸去求。
+
+老头是个甩手掌柜，嘴里常常念叨着世界这么大我要去看看，一会儿御剑飞行北疆，一会儿跑去江南，云游四海，摸不着踪迹。
+
+所幸还留下了千里传音符。小宝和师傅说了自己的困惑，师傅把藏书阁的钥匙给他。小宝谢过师傅，走进洞府找秘籍，在一众《想早衰就学社会学》、《雷法一级入门》、《葵花宝典多练此功必先》、《捡到了等撸少年的守坤》里寻找着老头说的引气入体的小绿册子。
+
+终于找到那绿油油的册子，小宝却够不到。他十岁出头，正是长身体的时候，个头不算高。他想捏个基础的字诀凌空咒，却因为法力低微而有些吃力。正苦恼着，身后一双手把他环住，小宝闻到熟悉的金疮药粉的气味，心跳不自觉加速，吞了口口水。转身，那熟悉的面庞就在面前。“谢谢师兄”一句话他说的像蚊子叫。苏新皓挑挑眉，小宝拿着来之不易的小册子，想到马上就能正式练习功法，一时间那些小别扭也荡然无存，他响亮地喊：
+
+“谢谢师兄！”还带着一点别扭的俗家口音。
+
+苏新皓一笑，想要拍拍他的肩膀或者摸摸他的头，終究还是作罢了。他收起了少见的柔和，又换上那种冷硬的神情，"引气时记得封住百会穴，木灵根最忌金器所伤。"嘱咐后便匆匆离去。小宝不知道的是，这时候的苏新皓本该在演武场的，他来掌师傅留下的火雷诀，就看见自己这个笨师弟垂头丧气的样子。鬼使神差，他搭了把手。
+
+不同于张泽禹，苏新皓没有时间慢慢修炼，他越级挑战师兄，每天满身伤痕入睡，都是为了尽快变强。那些围绕在他身边欢呼的弟子们不会知道，每一次的对决于他而言都是生死局。为了报仇，新皓踏过九千九百九十九个台阶的登云梯，到达师傅的面前已是浑身没有一块好肉。拜入青云峰，也是因为当年凶手留下的一块尊者腰牌。
+
+那日，老头高坐云端之上，淡淡开口：“青云峰不收复仇之刃。”苏新皓闻言抬头，字字泣血：“那便铸我为剑。”老者凝视着这个也不过十岁出头的少年。他知道，有一天他会变成这武林至尊。
+
+如果弱小就是慘遭灭门的理由，他要变得比所有人都强。而这条路上，不会有共享仇恨的人，也不会有并肩同行者，天上有他已逝的族人，他必须要为他们讨回公道。5:["slug","wu-ai-wu-hen","d"]
+6:["chapter","chapter-01","d"]
+0:["yWyw2hz9N66oXsSOVMQwk",[[["",{"children":["novel",{"children":[["slug","wu-ai-wu-hen","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__?{\"slug\":\"wu-ai-wu-hen\",\"chapter\":\"chapter-01\"}",{}]}]}]}]},"$undefined","$undefined",true],["",{"children":["novel",{"children":[["slug","wu-ai-wu-hen","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"title":"吾爱，吾恨。","content":"$3","chapters":[{"slug":"chapter-01","title":"第1章 · Chapter 1","order":1},{"slug":"chapter-02","title":"第2章 · Chapter 2","order":2},{"slug":"chapter-03","title":"第3章 · Chapter 3","order":3},{"slug":"chapter-04","title":"第4章 · Chapter 4","order":4}],"currentChapterSlug":"chapter-01","workSlug":"wu-ai-wu-hen","musicSrc":"$undefined","themeKey":"modern"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children","$6","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/441644f4b9715500.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{}],["$","body",null,{"className":"paper-texture min-h-screen","children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-screen flex flex-col items-center justify-center px-6 text-center","style":{"background":"var(--theme-background, #F5F0E8)"},"children":[["$","h1",null,{"className":"font-display text-6xl font-bold text-[var(--theme-text)] mb-4 opacity-20","children":"404"}],["$","p",null,{"className":"font-body text-lg text-[var(--theme-text-secondary)] mb-8","children":"这一页还没有故事"}],["$","$La",null,{"href":"/","className":"px-8 py-2.5 rounded-full font-heading text-sm tracking-wider bg-[var(--theme-text)] text-[var(--theme-paper)] hover:opacity-85 transition-opacity","children":"返回首页"}]]}],"notFoundStyles":[]}]}]]}]]}]],null],null],["$Lb",null]]]]
+b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"老头日记 — 一座数字文学馆"}],["$","meta","3",{"name":"description","content":"一座安静的数字文学馆。ALL FOR 宝铲。收录同人文学作品，沉浸式阅读，收藏级体验。张泽禹 x 苏新皓。"}],["$","meta","4",{"name":"author","content":"ImnotZoe"}],["$","meta","5",{"name":"keywords","content":"老头日记,宝铲,同人文学,数字文学馆,张泽禹,苏新皓,在线阅读"}],["$","meta","6",{"property":"og:title","content":"老头日记 — 一座数字文学馆"}],["$","meta","7",{"property":"og:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。张泽禹 x 苏新皓。"}],["$","meta","8",{"property":"og:site_name","content":"老头日记"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"老头日记"}],["$","meta","13",{"name":"twitter:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。"}]]
+1:null
