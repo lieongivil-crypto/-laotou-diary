@@ -1,0 +1,331 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   老头日记 — Global Styles
+   美学：学术档案 / 博物馆档案 / 扫描件
+   气质：诗意、冷静、极简、大量留白
+   ======================================== */
+
+/* ---- CSS Custom Properties ---- */
+:root {
+  /* 象牙白纸底 + 极淡腮红基调 */
+  --color-paper: #FBF9F5;
+  --color-cream: #F5F1EA;
+  --color-ink: #000000;
+  --color-ink-light: #1A1A1A;
+  --color-ink-muted: #3A3A3A;
+  --color-accent: #EE3F4D;
+  --color-accent-dim: rgba(238, 63, 77, 0.06);
+  --color-accent-secondary: #5B8C5A;
+  --color-blush: rgba(238, 63, 77, 0.03);
+
+  /* 字体：宋体为正文(打字机感) + 楷体为手写点缀 */
+  --font-body: 'Songti SC', 'STSong', 'Noto Serif SC', 'SimSun', 'Times New Roman', serif;
+  --font-heading: 'PingFang SC', 'Heiti SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --font-hand: 'Kaiti SC', 'STKaiti', 'LXGW WenKai', 'Georgia', serif;
+
+  --reading-width: 680px;
+  --reading-line-height: 2;
+  --reading-font-size: 0.95rem;
+
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ---- Reset & Base ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--reading-font-size);
+  line-height: var(--reading-line-height);
+  color: var(--color-ink);
+  background-color: var(--color-cream);
+  background-image:
+    /* 极淡腮红基调 - 左上 */
+    radial-gradient(ellipse at 15% 10%, rgba(238, 63, 77, 0.025) 0%, transparent 50%),
+    /* 极淡腮红基调 - 右下 */
+    radial-gradient(ellipse at 85% 90%, rgba(91, 140, 90, 0.018) 0%, transparent 50%);
+  min-height: 100vh;
+}
+
+/* ---- 纸张纹理（扫描件质感） ---- */
+.paper-texture {
+  position: relative;
+}
+.paper-texture::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* ---- 旧纸张扫描件纹理层 ---- */
+.aged-paper {
+  background-image:
+    /* 纸纹噪点 */
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.003) 2px,
+      rgba(0,0,0,0.003) 4px
+    ),
+    /* 扫描件边缘暗角 */
+    radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,0.03) 100%);
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: var(--color-ink);
+}
+
+/* 手写点缀：italic 使用楷体 */
+em, i, .handwriting {
+  font-family: var(--font-hand);
+}
+
+/* ---- Links ---- */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---- Selection ---- */
+::selection {
+  background: rgba(238, 63, 77, 0.12);
+  color: var(--color-ink);
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* ---- Markdown Content in Reading View (档案/扫描件风格) ---- */
+.reading-content {
+  color: #000000;
+}
+.reading-content h1,
+.reading-content h2,
+.reading-content h3,
+.reading-content h4,
+.reading-content h5,
+.reading-content h6 {
+  color: #000000;
+}
+.reading-content p {
+  color: #000000;
+}
+.reading-content h1 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 3rem 0 1.5rem;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+.reading-content h2 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin: 2.5rem 0 1rem;
+}
+.reading-content h3 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 2rem 0 0.75rem;
+}
+.reading-content p {
+  margin: 0 0 1.6rem;
+  text-indent: 2em;
+  line-height: var(--reading-line-height);
+  font-family: var(--font-body);
+  letter-spacing: 0.005em;
+}
+.reading-content p:first-of-type {
+  margin-top: 0;
+}
+.reading-content blockquote {
+  margin: 2rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 2px solid var(--color-accent);
+  background: rgba(238, 63, 77, 0.02);
+  font-family: var(--font-hand);
+  font-size: 0.95em;
+  color: var(--color-ink-light);
+  letter-spacing: 0.01em;
+}
+.reading-content blockquote p {
+  margin: 0;
+  text-indent: 0;
+}
+.reading-content hr {
+  margin: 3rem auto;
+  width: 20%;
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+.reading-content hr::after {
+  content: '·';
+  position: relative;
+  top: -0.65rem;
+  padding: 0 0.4rem;
+  background: var(--color-paper);
+  color: rgba(0, 0, 0, 0.12);
+  font-size: 1rem;
+}
+.reading-content em {
+  font-family: var(--font-hand);
+  font-style: normal;
+}
+.reading-content strong {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.reading-content ul, .reading-content ol {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+.reading-content li {
+  margin: 0.5rem 0;
+  text-indent: 0;
+}
+
+/* ---- Reading Progress Bar ---- */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: var(--color-accent);
+  z-index: 100;
+  transition: width 0.1s linear;
+}
+
+/* ---- Chapter Divider ---- */
+.chapter-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 3rem 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-hand);
+  font-size: 0.85rem;
+  letter-spacing: 0.25em;
+}
+.chapter-divider::before,
+.chapter-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(0,0,0,0.06), transparent);
+}
+
+/* ---- Card Hover ---- */
+.card-hover {
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+.card-hover:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* ---- Page Transition ---- */
+.page-enter {
+  animation: fadeUp 0.5s ease-out;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Page Flip Animation ---- */
+@keyframes flipPageRight {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(-160deg); }
+}
+@keyframes flipPageLeft {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(160deg); }
+}
+
+/* ---- Ambient Light ---- */
+.ambient-light {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(140px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---- HP Theme: 魔法档案 ---- */
+.hp-theme .reading-content {
+  border-left: 1px solid rgba(26, 71, 42, 0.06);
+  border-right: 1px solid rgba(26, 71, 42, 0.06);
+}
+.hp-theme .reading-content blockquote {
+  border-left-color: rgba(26, 71, 42, 0.25);
+  background: rgba(26, 71, 42, 0.02);
+}
+
+/* ---- Dark Mode ---- */
+.dark {
+  --color-paper: #1E1E22;
+  --color-cream: #16161A;
+  --color-ink: #E0DED8;
+  --color-ink-light: #A8A6A0;
+  --color-ink-muted: #6E6C68;
+  --color-accent: #F19483;
+  --color-accent-dim: rgba(241, 148, 131, 0.08);
+  --color-accent-secondary: #7CB87B;
+  --color-blush: rgba(241, 148, 131, 0.04);
+}
+.dark body {
+  background-color: var(--color-cream);
+  background-image:
+    radial-gradient(ellipse at 15% 10%, rgba(241, 148, 131, 0.03) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 90%, rgba(124, 184, 123, 0.02) 0%, transparent 50%);
+}
+.dark .reading-content blockquote {
+  background: rgba(241, 148, 131, 0.06);
+}
+.dark ::selection {
+  background: rgba(241, 148, 131, 0.18);
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+}
