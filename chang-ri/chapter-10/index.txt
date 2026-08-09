@@ -1,0 +1,116 @@
+2:I[8061,["972","static/chunks/972-d0584390b5bdf9c5.js","634","static/chunks/634-cdaf7bf2d1d8bf12.js","38","static/chunks/app/novel/%5Bslug%5D/%5Bchapter%5D/page-637e74ab102070d1.js"],"default"]
+4:I[4707,[],""]
+7:I[6423,[],""]
+8:I[2707,["185","static/chunks/app/layout-713231853b01e3a3.js"],"default"]
+9:I[9670,["185","static/chunks/app/layout-713231853b01e3a3.js"],"ThemeProvider"]
+a:I[2972,["972","static/chunks/972-d0584390b5bdf9c5.js","160","static/chunks/app/not-found-d0cf564cdd441e32.js"],""]
+3:T1d78,# 第10章 · 彩蛋：人物小传
+
+> 
+他俩到底怎么想的、为什么要这么写、暗线又是什么、有什么深意。
+
+  
+由于我希望能够在书写上多多突破一下单一人设对于宝铲文学的固定化，所以这篇作品其实有很多我对于这两个人的投射。也就是夹杂了我对他们关系流动之中的真实捕捉。
+
+如果你以刻板的视角去看，你会觉得这是一篇舞暗恋人设的文章。但其实——
+
+01这个文章的【第一主角】更多的是放在（张泽禹）身上。
+
+此处回答一个读者朋友提出的核心疑问：
+
+苏新皓怎么确定自己对张泽禹是romantic（浪漫倾向）的喜欢而不是朋友情？
+
+这一篇写的时候在文学性上参考了《德米安》、《长夜将至》，以及齐泽克《视差之见》。
+
+苏新皓在文中首先有一个「象征意义」。他是日神精神的具身化，而不是像张泽禹那样被赋予了完整的心理纵深。
+
+苏新皓不需要一个展开的心理动机，因为他在叙事中的功能是作为张泽禹自性化的“对位”——他的存在本身就构成了张泽禹需要穿越的那堵墙的另一面。
+
+但我也给了苏新皓一个关键的灰度：“苏新皓可能一生也谈过别的恋爱，毕竟有10年没见了，他其实也没那么强行找张泽禹，或者把一切说开。那为什么会这样呢？其实更多的就是因为苏新皓他还是一个，他没那么去，我认为他对别人的感情不明显（te喜欢把所有内心生发的东西都先在外部接收一下，外化一下），但会爱“感情明显的人”。（我觉得爷的择偶属性里要求对方出石即忠诚：only looks at me的权限是比较高的）”
+
+这句话是理解苏新皓的钥匙。苏新皓不是没有感情——他是识别不了自己的感情，除非有人先用强烈的、明显的方式表达了。
+
+他对朱志鑫的感情“不明显”（其实是我不想写！），
+
+他对张泽禹的感情也需要用三个月来“弄清楚”。
+
+但一旦有人对他表达了清晰的感情（醉酒那晚张泽禹说“你可不可以也看着我”），他的TE-NI系统就会被激活。他就开始思考感情的意义。然后他才会觉察—喜欢/不喜欢。
+
+每个人在关系里寻找的东西不一样。张泽禹寻找的是“被看见”（他得到了），苏新皓寻找的是“被真实地看见”（他得到了），朱志鑫寻找的是“告别”（他也得到了）。
+
+02张泽禹的防御机制
+
+第一：“工具理性”/“绝对防御”——Te-Si。
+
+Te负责构建理论框架（“这是投射，不是爱”），Si负责保存所有支持这个框架的证据（“他不需要我”的每一个细节）。两个功能互相强化，形成一个自洽的闭环。
+
+第二：“恐惧型-回避”依恋类型。
+
+明写的是暗恋（渴望），暗写的是回避（恐惧）。
+
+引用这句话来拆解并命名张泽禹的行为模式。顾城《避免》“我避免结束，所以避免了一切的开始”张泽禹反复告诉自己“苏新皓不需要你”，从而在实际上被拒绝之前，已经先自己拒绝了自己。这比被拒绝更安全——因为被拒绝是别人夺走希望，而自我否定是自己主动掐灭希望。主动掐灭至少在形式上保留了控制感。
+
+第三：高低位
+
+张泽禹在意识层面认为自己处于权力关系的底层（仰望日神），但在潜意识层面，他通过“只有我看到了真实的你”建立了一种隐秘的优越感。这是一种心理代偿：我比你所有的崇拜者都更接近你。这份隐秘的优越，混合了好感/自我压抑/隐秘的优越感等等，才是张泽禹能持续十年“注视”的真正驱动力。
+
+第四：张泽禹的人格阴影
+
+张泽禹的阴影是他不敢承认的渴望——不是对苏新皓的渴望（这个他至少用“注视”来命名了），而是对被苏新皓看见的渴望。注意第五章的那句话：“他对苏新皓的情感是像飞蛾。像一颗被迫偏离轨道的行星那样，被某种引力拽着，无法自控地望向那颗发光的天体。”——这个比喻的深层结构是：他希望自己不是飞蛾，不是行星，而是一个同样发光的天体。他渴望的不是仰望苏新皓，而是与苏新皓对等。
+
+03苏新皓的阴影：日神的阴影面
+
+首先确立一个命题：“完美是以牺牲人物的自我个性为代价的”
+
+苏新皓的核心防御是完美主义（perfectionism）——一种高度社会化的、被文化鼓励的防御。他的“完美”是一具壳。
+
+原文：“他的痛苦、快乐、情欲，都通通藏在那具完美的躯壳里，外人不能窥见半分。”
+
+苏新皓的完美不是美德，是防御。而且这个防御的成本极高——“完美是以牺牲人物的自我个性为代价的”。这意味着苏新皓的Persona（社会面具）不仅向外欺骗了他人，也向内吞噬了他自己。他的艺术追求、感性部分都不符合“天之骄子”的人设，所以被压抑了。所以阿志对他来说，是一个出口。所以他天然会喜欢张泽禹，是有基础的。
+
+这也解释了“为什么苏新皓被删了之后不去找”。
+
+我的回答是：
+
+苏新皓的Se（外倾实感）让他在外部世界如鱼得水——钢琴演奏、舞蹈、学生会主席。但他的Fi（内倾情感）和张泽禹处于完全对称的劣势位置。
+
+这意味着他们在情感处理上有一模一样的伤口：都需要通过Te（理性分析）来迂回地接触自己的情感。
+
+“我花了三个月的时间弄清楚一件事——我喜欢你。”三个月。不是因为迟钝。是因为他的情感需要通过Te的过滤才能被允许进入意识。
+
+“他自尊心非常强，害怕别人看到他不完美的那一面。但有时候不完美是一种真实的体现，是一种生命力的体现，虚假或说完美的那一面，它是一种表象的体现，那么那个时候其实他也拒绝了一种真实的爱去爱他。”
+
+苏新皓的阴影是他的脆弱。在乎的人离开而躲在课本后面哭。而这个脆弱的瞬间，恰恰是张泽禹爱上他的起点——不是因为他完美，而是因为他不完美。张泽禹在第二章说：
+
+“他不是一件完美而易碎的器皿，他是一个人。”（这里又扣回张泽禹的人格阴影）
+
+04 关于“赋格”结构：从音乐到叙事
+
+我用了很多镜映的概念：
+
+墙（隔绝）vs 石塔（自省）
+
+月亮的清冷（距离）vs 水仙花（希望）
+
+琴房（过去）vs 音乐厅（现在）
+
+05“相比于迷恋苏新皓，其实张泽禹更喜欢单恋吧？”（是否有潜在性单恋心理动机）
+
+是。
+
+单恋是一种“安全的失控”——表面上是失控（被情感灌醉），实际上完全在控制范围内（不需要对方的回应，不需要面对拒绝的风险，不需要处理真实关系中的不确定性）。
+
+张泽禹的“注视”是自给自足的：不需要苏新皓是时刻跟他在一个系统里互动的（两个主体之间），他只需要苏新皓存在（作为客体）。
+
+文章框架：解构 → 去防御化 → 等待 → 然后爱
+
+：‘事情并不是你想的那个样子，但是恭喜你们都在里面体验到了自己最想体验的部分，无论是痛苦的部分还是幸福的部分’。”
+
+  Afterword
+
+  
+Please drop by the Archive and comment to let the creator know if you enjoyed their work!5:["slug","chang-ri","d"]
+6:["chapter","chapter-10","d"]
+0:["yWyw2hz9N66oXsSOVMQwk",[[["",{"children":["novel",{"children":[["slug","chang-ri","d"],{"children":[["chapter","chapter-10","d"],{"children":["__PAGE__?{\"slug\":\"chang-ri\",\"chapter\":\"chapter-10\"}",{}]}]}]}]},"$undefined","$undefined",true],["",{"children":["novel",{"children":[["slug","chang-ri","d"],{"children":[["chapter","chapter-10","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"title":"长日将至","content":"$3","chapters":[{"slug":"chapter-01","title":"第1章 · 冬令时","order":1},{"slug":"chapter-02","title":"第2章 · 自转，公转","order":2},{"slug":"chapter-03","title":"第3章 · 日神，酒神。","order":3},{"slug":"chapter-04","title":"第4章 · 《Air on the G String》","order":4},{"slug":"chapter-05","title":"第5章 · 共时性","order":5},{"slug":"chapter-06","title":"第6章 · 长日","order":6},{"slug":"chapter-07","title":"第7章 · 将至","order":7},{"slug":"chapter-08","title":"第8章 · 尾声：长日将至","order":8},{"slug":"chapter-09","title":"第9章 · 后记：关于等待","order":9},{"slug":"chapter-10","title":"第10章 · 彩蛋：人物小传","order":10}],"currentChapterSlug":"chapter-10","workSlug":"chang-ri","musicSrc":"$undefined","themeKey":"modern"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children","$6","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/441644f4b9715500.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{}],["$","body",null,{"className":"paper-texture min-h-screen","children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-screen flex flex-col items-center justify-center px-6 text-center","style":{"background":"var(--theme-background, #F5F0E8)"},"children":[["$","h1",null,{"className":"font-display text-6xl font-bold text-[var(--theme-text)] mb-4 opacity-20","children":"404"}],["$","p",null,{"className":"font-body text-lg text-[var(--theme-text-secondary)] mb-8","children":"这一页还没有故事"}],["$","$La",null,{"href":"/","className":"px-8 py-2.5 rounded-full font-heading text-sm tracking-wider bg-[var(--theme-text)] text-[var(--theme-paper)] hover:opacity-85 transition-opacity","children":"返回首页"}]]}],"notFoundStyles":[]}]}]]}]]}]],null],null],["$Lb",null]]]]
+b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"老头日记 — 一座数字文学馆"}],["$","meta","3",{"name":"description","content":"一座安静的数字文学馆。ALL FOR 宝铲。收录同人文学作品，沉浸式阅读，收藏级体验。张泽禹 x 苏新皓。"}],["$","meta","4",{"name":"author","content":"ImnotZoe"}],["$","meta","5",{"name":"keywords","content":"老头日记,宝铲,同人文学,数字文学馆,张泽禹,苏新皓,在线阅读"}],["$","meta","6",{"property":"og:title","content":"老头日记 — 一座数字文学馆"}],["$","meta","7",{"property":"og:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。张泽禹 x 苏新皓。"}],["$","meta","8",{"property":"og:site_name","content":"老头日记"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"老头日记"}],["$","meta","13",{"name":"twitter:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。"}]]
+1:null

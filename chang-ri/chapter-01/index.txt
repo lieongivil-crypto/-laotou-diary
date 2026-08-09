@@ -1,0 +1,86 @@
+2:I[8061,["972","static/chunks/972-d0584390b5bdf9c5.js","634","static/chunks/634-cdaf7bf2d1d8bf12.js","38","static/chunks/app/novel/%5Bslug%5D/%5Bchapter%5D/page-637e74ab102070d1.js"],"default"]
+4:I[4707,[],""]
+7:I[6423,[],""]
+8:I[2707,["185","static/chunks/app/layout-713231853b01e3a3.js"],"default"]
+9:I[9670,["185","static/chunks/app/layout-713231853b01e3a3.js"],"ThemeProvider"]
+a:I[2972,["972","static/chunks/972-d0584390b5bdf9c5.js","160","static/chunks/app/not-found-d0cf564cdd441e32.js"],""]
+3:Tdf6,# 第1章 · 冬令时
+
+γνῶθι σεαυτόν
+
+认识你自己
+
+ 
+
+德尔斐阿波罗神庙箴言
+
+ 
+
+01
+
+苏黎世的十二月，瑞士已进入冬令时。太阳落山的早，白昼戛然而止，短得像一声叹息。
+
+张泽禹从荣格学院的图书馆走出来时，天已经完全黑了，再不见一丝暮色的残影。他所就读的C.G. Jung Institute Zurich位于苏黎世湖东岸的小镇——库斯纳赫特。
+
+小镇沿湖而建，湖对岸的阿尔卑斯山脉在暮色里只剩下一道墨蓝色的剪影，山顶积雪反射着最后一点天光，像是群山在天地间的呼吸。
+
+欧洲的冬令时向来难捱，他把围巾裹紧了一点——
+
+苏黎世湖的冬天不比他曾经生活过的柏林温柔，湖面还没有结冰，但每天早上窗台上都落着一层薄霜。
+
+荣格学院不大。一栋建于十九世纪末的宅邸改成的教学楼，加上几间研讨室、一座图书馆和一片安静得几乎能听见自己心跳的花园。
+
+荣格本人晚年在苏黎世湖边亲手建了一座石塔，就在离学院不远的波林根。
+
+这位心理学界的大拿，无数热爱心理学、哲学、神学的朝圣者，曾经来到他生前的地方瞻仰，驻足。
+
+张泽禹学业繁忙，只抽空去过一次，站在那座没有电、没有自来水、只有石头和寂静的塔楼前。静静地伫立着，想了很久。
+
+他想，一个人得有多大的决心，多么坚定的意志，才敢把自己置身于此，离群索居，独自苦修。而那些朝圣荣格的人，又是得花费多久的时间、精力，从无数个其他国家转机飞到苏黎世，再驱车前往，来到这里。只为看看卡尔·荣格生前生活过的地方...
+
+不过，今天他可没空想荣格。
+
+同学们约好了在苏黎世老城的圣诞集市逛逛，然后张泽禹计划去音乐厅听一场演奏会。
+他的导师——一位研究荣格和神话原型批评的德国老太太——给他塞了一张票。
+
+“去吧，ZACK。今晚的钢琴家是中国人，”
+
+她说，“你或许会想听。“
+
+张泽禹接过票看了看。Tonhalle Zürich，苏黎世音乐厅。
+
+晚八点。钢琴独奏。
+
+一瞥，名字没来得及看——他把票放进了大衣内侧口袋，匆匆推门出去。
+
+雪天。张泽禹从集市抽身，跟朋友们打了个招呼，还是晚了些。赶到音乐厅的时候已经开场了。工作人员把他引到二楼侧翼的座位，他道谢，压低身子坐下来，刚好听到第一首曲子的尾声。
+
+演奏者坐在舞台正中央的一架斯坦威前，聚光灯把那个人照得像一尊大理石雕像。高贵、不可亲近、不动如山。
+
+最后一个和弦沉下去，全场鸦雀无声了两秒，然后掌声如期而至。
+
+台上的人起身鞠躬。深黑色的演出服，身形挺拔，头发应该是打了发蜡，梳得一丝不苟。他直起身时，灯光恰好打在他的侧脸上——那个轮廓，下巴微微上扬的弧度，那双在琴键上翻飞过的手，此刻垂在身体两侧，指节分明。
+
+张泽禹感到自己的心脏在那一瞬间停止跳动了。
+
+不对。是跳得太快，快到像被什么东西从胸腔里猛地撞了一下。
+
+他低头看手里已经被捏皱了的票根。借着音乐厅昏暗的灯光，他终于读到了那行字——
+
+「Xinhao Su — Liszt, Bach, Debussy」
+
+苏新皓。
+
+……
+
+苏新皓。
+
+张泽禹在心里无声吟诵着这个遥远、陌生而又熟悉的名字。
+
+那些尘封的回忆再次汹涌而来。
+
+苏新皓。好久不见。5:["slug","chang-ri","d"]
+6:["chapter","chapter-01","d"]
+0:["yWyw2hz9N66oXsSOVMQwk",[[["",{"children":["novel",{"children":[["slug","chang-ri","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__?{\"slug\":\"chang-ri\",\"chapter\":\"chapter-01\"}",{}]}]}]}]},"$undefined","$undefined",true],["",{"children":["novel",{"children":[["slug","chang-ri","d"],{"children":[["chapter","chapter-01","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"title":"长日将至","content":"$3","chapters":[{"slug":"chapter-01","title":"第1章 · 冬令时","order":1},{"slug":"chapter-02","title":"第2章 · 自转，公转","order":2},{"slug":"chapter-03","title":"第3章 · 日神，酒神。","order":3},{"slug":"chapter-04","title":"第4章 · 《Air on the G String》","order":4},{"slug":"chapter-05","title":"第5章 · 共时性","order":5},{"slug":"chapter-06","title":"第6章 · 长日","order":6},{"slug":"chapter-07","title":"第7章 · 将至","order":7},{"slug":"chapter-08","title":"第8章 · 尾声：长日将至","order":8},{"slug":"chapter-09","title":"第9章 · 后记：关于等待","order":9},{"slug":"chapter-10","title":"第10章 · 彩蛋：人物小传","order":10}],"currentChapterSlug":"chapter-01","workSlug":"chang-ri","musicSrc":"$undefined","themeKey":"modern"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children","$6","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","novel","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/441644f4b9715500.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{}],["$","body",null,{"className":"paper-texture min-h-screen","children":[["$","$L8",null,{}],["$","$L9",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":["$","div",null,{"className":"min-h-screen flex flex-col items-center justify-center px-6 text-center","style":{"background":"var(--theme-background, #F5F0E8)"},"children":[["$","h1",null,{"className":"font-display text-6xl font-bold text-[var(--theme-text)] mb-4 opacity-20","children":"404"}],["$","p",null,{"className":"font-body text-lg text-[var(--theme-text-secondary)] mb-8","children":"这一页还没有故事"}],["$","$La",null,{"href":"/","className":"px-8 py-2.5 rounded-full font-heading text-sm tracking-wider bg-[var(--theme-text)] text-[var(--theme-paper)] hover:opacity-85 transition-opacity","children":"返回首页"}]]}],"notFoundStyles":[]}]}]]}]]}]],null],null],["$Lb",null]]]]
+b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"老头日记 — 一座数字文学馆"}],["$","meta","3",{"name":"description","content":"一座安静的数字文学馆。ALL FOR 宝铲。收录同人文学作品，沉浸式阅读，收藏级体验。张泽禹 x 苏新皓。"}],["$","meta","4",{"name":"author","content":"ImnotZoe"}],["$","meta","5",{"name":"keywords","content":"老头日记,宝铲,同人文学,数字文学馆,张泽禹,苏新皓,在线阅读"}],["$","meta","6",{"property":"og:title","content":"老头日记 — 一座数字文学馆"}],["$","meta","7",{"property":"og:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。张泽禹 x 苏新皓。"}],["$","meta","8",{"property":"og:site_name","content":"老头日记"}],["$","meta","9",{"property":"og:locale","content":"zh_CN"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"老头日记"}],["$","meta","13",{"name":"twitter:description","content":"一座安静的数字文学馆。ALL FOR 宝铲。"}]]
+1:null
